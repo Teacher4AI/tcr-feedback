@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ANA 3.3 Sample conditioning — TCR Preview</title>
-    <link rel="stylesheet" href="style.css?v=1793367798042">
+    <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
     <div class="page-wrapper">
@@ -67,28 +67,29 @@
 <li>De analyzer beschermen.</li>
 <li>Het monster niet veranderen.</li>
 </ul>
-<h4>Voorbeeld: pH-meting in een reactor</h4>
+<h4>Voorbeeld: natriummeting in het water van een reactor</h4>
 <p><strong>Het proces:</strong></p>
 <ul>
-<li>Temperatuur: 180°C (veel te heet voor de <a href="../afkortingen.html#abbr-pH-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="zuurgraad: Schaal van 0 tot 14 die aangeeft hoe zuur of basisch een vloeistof is. pH 7 = neutraal, lager = zuur, hoger = basisch.">pH</abbr></a>-sensor).</li>
+<li>Temperatuur: 180°C (veel te heet voor de natriumsensor).</li>
 <li>Druk: 80 bar (te hoog voor het systeem).</li>
 <li>Monster: waterige oplossing met opgeloste stoffen.</li>
 </ul>
 <p><strong>Wat moet je doen?</strong></p>
 <ul>
 <li><strong>Moet veranderen:</strong> temperatuur en druk (anders gaat de analyzer kapot).</li>
-<li><strong>Mag niet veranderen:</strong> de <a href="../afkortingen.html#abbr-pH-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="zuurgraad: Schaal van 0 tot 14 die aangeeft hoe zuur of basisch een vloeistof is. pH 7 = neutraal, lager = zuur, hoger = basisch.">pH</abbr></a>-waarde.</li>
-<li><strong>Het gevaar:</strong> als je te snel afkoelt, kunnen stoffen neerslaan en dan klopt de pH-meting niet meer.</li>
+<li><strong>Mag niet veranderen:</strong> de natriumconcentratie.</li>
+<li><strong>Het gevaar:</strong> als je afkoelt, kunnen stoffen neerslaan en dat kan de natriummeting beïnvloeden.</li>
 </ul>
 <p><strong>De oplossing:</strong></p>
 <ul>
-<li>Langzaam afkoelen naar 50°C (zodat alles in balans blijft).</li>
-<li>Druk verlagen naar &lt;10 bar (zonder schokken).</li>
-<li>Het monster snel naar de analyzer brengen (korte verblijftijd zodat het representatief is).</li>
-<li>Monster terugleiden naar het proces.</li>
+<li>Afkoelen naar een temperatuur boven de temperatuur waarbij zouten neerslaan. De sensor moet wel geschikt zijn voor die temperatuur.</li>
+<li>Druk verlagen naar een druk waarvoor de sensor geschikt is. Hoe laag precies hangt af van het product en de sensor. Een lagere druk heeft ook uit veiligheidsoogpunt de voorkeur.</li>
+<li>Het monster snel naar de analyzer brengen (korte responstijd, zodat het meetresultaat representatief is voor wat er in het proces gebeurt).</li>
+<li>Het monster moet na de meting worden afgevoerd. Soms kan dat naar een plek met een lage druk of naar een afvoersysteem (sewer). Soms moet het worden verzameld in een vat, met een pomp die het onder hoge druk terugvoert naar het proces (een recoverysysteem).</li>
 </ul>
+<p><strong>Let op:</strong> bij sommige metingen, zoals <a href="../afkortingen.html#abbr-pH-jump" style="text-decoration: none;"><abbr title="zuurgraad: Schaal van 0 tot 14 die aangeeft hoe zuur of basisch een vloeistof is. pH 7 = neutraal, lager = zuur, hoger = basisch." style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;">pH</abbr></a>, verandert de waarde van nature door temperatuur- en drukveranderingen. Daarvoor zijn speciale meetprincipes of compensaties nodig.</p>
 <h4>Tijd is belangrijk!</h4>
-<p>Hoe langer het monster onderweg is naar de analyzer, hoe groter de kans dat er iets verandert. Bovendien is het belangrijk de tijd tussen <a href="../afkortingen.html#abbr-sample-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="Een klein deel uit een grotere hoeveelheid product of processtroom dat naar de analyzer of het lab gaat om te meten. Een goed sample is representatief voor wat er werkelijk in de hoofdleiding stroomt.">sample</abbr></a> name en de uiteindelijke meting zo kort mogelijk is:</p>
+<p>Hoe langer het monster onderweg is naar de analyzer, hoe groter de kans dat er iets verandert. Houd de tijd tussen <a href="../afkortingen.html#abbr-monstername-jump" style="text-decoration: none;"><abbr title="De manier waarop je monster uit een proces haalt. Een goed monster is representatief voor wat er werkelijk in de hoofdleiding stroomt." style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;">monstername</abbr></a> en meting daarom zo kort mogelijk. Onderweg kan er van alles gebeuren:</p>
 <ul>
 <li>Condensatie kan optreden.</li>
 <li>Stoffen kunnen neerslaan.</li>
@@ -115,18 +116,18 @@
 </div>
 <div style="max-width: 780px; margin: 20px 0;">
 <div style="border: 2px solid #b0bd36; border-radius: 10px; padding: 12px; margin: 14px 0;">
-<p style="margin: 0 0 8px;"><strong>De gouden regel zegt: "verander alleen wat nodig is voor de analyzer". Wat moet bij een pH-meting in een hete reactor zeker NIET veranderen?</strong></p>
+<p style="margin: 0 0 8px;"><strong>De gouden regel zegt: "verander alleen wat nodig is voor de analyzer". Wat moet bij een natriummeting in een hete reactor zeker NIET veranderen?</strong></p>
 <details style="border: 1px solid #e6e6e6; border-radius: 8px; padding: 8px; margin: 8px 0;">
 <summary style="list-style: none; cursor: pointer; background: #006445; color: #fff; padding: 8px 10px; border-radius: 6px; display: block;">A) De temperatuur van het monster</summary>
-<div style="margin-top: 8px;">❌ Temperatuur wél aanpassen mag, want de pH-sensor kan geen 180°C aan; dat is geen schending van de gouden regel.</div>
+<div style="margin-top: 8px;">❌ Temperatuur wél aanpassen mag, want de natriumsensor kan geen 180°C aan; dat is geen schending van de gouden regel.</div>
 </details>
 <details style="border: 1px solid #e6e6e6; border-radius: 8px; padding: 8px; margin: 8px 0;">
-<summary style="list-style: none; cursor: pointer; background: #006445; color: #fff; padding: 8px 10px; border-radius: 6px; display: block;">B) De pH-waarde van het monster</summary>
-<div style="margin-top: 8px;">✅ Correct! De grootheid die je meet, moet representatief blijven; te snel afkoelen kan stoffen laten neerslaan en de pH veranderen.</div>
+<summary style="list-style: none; cursor: pointer; background: #006445; color: #fff; padding: 8px 10px; border-radius: 6px; display: block;">B) De natriumconcentratie van het monster</summary>
+<div style="margin-top: 8px;">✅ Correct! De grootheid die je meet, moet representatief blijven; bij het afkoelen kunnen stoffen neerslaan en dat kan de natriummeting beïnvloeden.</div>
 </details>
 <details style="border: 1px solid #e6e6e6; border-radius: 8px; padding: 8px; margin: 8px 0;">
 <summary style="list-style: none; cursor: pointer; background: #006445; color: #fff; padding: 8px 10px; border-radius: 6px; display: block;">C) De druk van het monster</summary>
-<div style="margin-top: 8px;">❌ Druk verlagen mag, zolang dit niet de pH-waarde beïnvloedt; bescherming van de analyzer is toegestaan.</div>
+<div style="margin-top: 8px;">❌ Druk verlagen mag, zolang dit niet de natriumconcentratie beïnvloedt; bescherming van de analyzer is toegestaan.</div>
 </details>
 <details style="border: 1px solid #e6e6e6; border-radius: 8px; padding: 8px; margin: 8px 0;">
 <summary style="list-style: none; cursor: pointer; background: #006445; color: #fff; padding: 8px 10px; border-radius: 6px; display: block;">D) De flow door de analyzer</summary>
@@ -155,50 +156,50 @@
 </div>
 </details>
 <div style="margin: 16px 0;">
-<p style="background: #e8f5e9; padding: 12px; border-left: 4px solid #4caf50; margin: 0;"><strong>📖 Praktijkvoorbeeld: zuurstofmeting in afvalwater</strong></p>
+<p style="background: #e8f5e9; padding: 12px; border-left: 4px solid #4caf50; margin: 0;"><strong>📖 Praktijkvoorbeeld: geleidbaarheidsmeting in afvalwater</strong></p>
 <div style="background: #f5f5f5; padding: 16px; border-left: 4px solid #bdbdbd;">
 <p style="margin: 0;"><strong>De situatie:</strong></p>
 <ul style="margin: 4px 0 8px 0; padding-left: 24px;">
-<li>Je wilt zuurstof meten in afvalwater.</li>
-<li>De vloeistof zit vol vaste deeltjes.</li>
+<li>Je wilt de geleidbaarheid meten in afvalwater.</li>
+<li>De vloeistof zit vol vaste deeltjes die de sensor kunnen vervuilen.</li>
 </ul>
 <p style="margin: 8px 0 0;"><strong>Hoe pak je dit aan?</strong></p>
-<h4 style="margin: 8px 0 4px;">Stap 1 — Grove scheiding: cycloonafscheider</h4>
-<p style="margin: 0 0 6px;">Haalt 90% van het grove vuil weg. Werkt op basis van centrifugaalkracht: de vloeistof wordt in een spiraal rondgedraaid, deeltjes worden naar buiten geslingerd en zakken naar beneden, terwijl de schone samplevloeistof in het midden wordt afgetapt.</p>
-<h4 style="margin: 8px 0 4px;">Stap 2 — Fijne filtering: patroonfilter 250 μm</h4>
+<h4 style="margin: 8px 0 4px;">Stap 1: grove scheiding met een cycloonafscheider</h4>
+<p style="margin: 0 0 6px;">Haalt het grootste deel van het grove vuil weg. Werkt op basis van centrifugaalkracht (draaibeweging): de vloeistof wordt met een verhoogde snelheid in een cycloon rondgedraaid, waardoor de deeltjes naar buiten worden geslingerd, naar beneden vallen en aan de onderzijde worden afgevoerd. Het water waar een groot deel van het vuil uit is, wordt vaak bovenin de cycloon afgetapt.</p>
+<p style="margin: 0 0 6px;">Is reinigen met een cycloon niet genoeg? Dan kun je een tweede filterstap toevoegen:</p>
+<h4 style="margin: 8px 0 4px;">Stap 2: fijne filtering met een patroonfilter van 25 μm</h4>
 <p style="margin: 0;">Haalt de resterende kleinere deeltjes weg die door de cycloon zijn gekomen. Een patroonfilter is een cilindervormige filter die je kunt vervangen als hij vol zit.</p>
 <p style="margin: 8px 0 0;"><strong>Waarom dit werkt:</strong></p>
 <ul style="margin: 4px 0 0 0; padding-left: 24px;">
-<li>De opgeloste zuurstof gaat door alle filters heen.</li>
-<li>De vaste deeltjes worden tegengehouden (die zouden de sensor kunnen beschadigen).</li>
-<li>Het monster blijft representatief: de opgeloste zuurstofconcentratie blijft hetzelfde.</li>
+<li>De opgeloste zouten (die de geleidbaarheid bepalen) gaan door alle filters heen, waardoor het meetresultaat niet wordt beïnvloed.</li>
+<li>De vaste deeltjes worden tegengehouden (die zouden de sensor kunnen vervuilen of beschadigen).</li>
 </ul>
 </div>
 </div>
 <h4>Scheiding van gas en vloeistof</h4>
 <p>Soms zit er gas én vloeistof in je monster, maar je wilt er maar één van meten.</p>
 <div style="margin: 16px 0;">
-<p style="background: #e8f5e9; padding: 12px; border-left: 4px solid #4caf50; margin: 0;"><strong>📖 Voorbeeld: waterstof in zuurstof meten</strong></p>
+<p style="background: #e8f5e9; padding: 12px; border-left: 4px solid #4caf50; margin: 0;"><strong>📖 Voorbeeld: waterstof in stikstof meten</strong></p>
 <div style="background: #f5f5f5; padding: 16px; border-left: 4px solid #bdbdbd;">
-<p style="margin: 0;"><strong>Probleem:</strong> de analyzer wil alleen gas, maar het monster bevat waterdruppeltjes.</p>
-<p style="margin: 8px 0 0;"><strong>Oplossing:</strong> afscheidingsvat met druppelvanger — een klein vat waar het gas langzamer gaat stromen, waardoor de druppels naar beneden zakken en worden afgetapt. Eventueel kan het gas vóór dit scheidingsvat worden afgekoeld om condensatie te bevorderen.</p>
+<p style="margin: 0;"><strong>Probleem:</strong> de analyzer wil alleen gas, maar het monster bevat ook vloeistofdruppeltjes.</p>
+<p style="margin: 8px 0 0;"><strong>Oplossing:</strong> afscheidingsvat met druppelvanger: een klein vat waar het gas langzamer gaat stromen, waardoor de druppels naar beneden zakken en kunnen worden afgetapt. Het gas kan ook nog waterdamp bevatten. Dan kun je het samplegas eerst afkoelen om de waterdamp te laten condenseren.</p>
 <p style="margin: 8px 0 0;"><strong>Resultaat:</strong> droge gasstroom die representatief is in de gasfase. Het resultaat moet eventueel gecompenseerd worden voor de verwijderde hoeveelheid water.</p>
 </div>
 </div>
 <p>Belangrijke regel bij koelen in algemeen: De koeler mag alleen de stoffen weghalen die je niet wilt meten. Wat je wel wilt meten, moet wel in het te meten monster blijven!</p>
 <h3 style="margin-top: 30px;">3.5 Temperatuurregeling: de juiste warmte</h3>
 <h4>Waarom temperatuur zo’n grote rol speelt</h4>
-<p>Analyzers werken precies zoals mensen: ze hebben hun "juiste temperatuur" nodig om goed te functioneren. Maar het gaat verder dan alleen de analyzer gelukkig houden — het sample-systeem moet de monstertemperatuur aanpassen aan de specificatie van de analyzer, zonder de concentratie van de te meten componenten te veranderen.</p>
-<p>Dit alles doe je voor de <strong>betrouwbaarheid</strong> — vier redenen waarom temperatuur de meting maakt of breekt:</p>
+<p>De juiste temperatuur is voor procesanalyzers in het algemeen een belangrijk punt. Analyzers lijken daarin op mensen: ze hebben hun "juiste temperatuur" nodig om goed te functioneren. Maar het gaat om meer dan alleen de analyzer tevreden houden: het monsterconditioneringssysteem moet de temperatuur van het monster aanpassen naar de temperatuur waarvoor de analyzer geschikt is, zonder de concentratie van de te meten stoffen te veranderen.</p>
+<p>Dit alles doe je voor de <strong>betrouwbaarheid van de meting</strong>. Vier redenen waarom temperatuur de meting maakt of breekt:</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; max-width: 780px;">
 <div style="flex: 1 1 220px; min-width: 240px; background: #fff; border-left: 4px solid #4caf50; padding: 16px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
 <h4 style="margin: 0 0 8px; color: #333;">1. Nauwkeurigheid van de meting</h4>
-<p style="margin: 0; font-size: 14px; color: #333;">Door de monstertemperatuur binnen de specificatie van het analyzer-systeem te houden, waarborg je de <a href="../afkortingen.html#abbr-nauwkeurigheid-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="Hoe dicht een meting bij de werkelijke waarde ligt. Niet hetzelfde als precisie!">nauwkeurigheid</abbr></a> van elke meting.</p>
+<p style="margin: 0; font-size: 14px; color: #333;">Het bepaalt hoe goed je analyzer meet. Houd je de temperatuur van het monster binnen de grenzen die de leverancier opgeeft, dan gaat de analyzer daardoor niet kapot.</p>
 </div>
 <div style="flex: 1 1 220px; min-width: 240px; background: #fff; border-left: 4px solid #2196f3; padding: 16px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
 <h4 style="margin: 0 0 8px; color: #333;">2. Chemische samenstelling behouden</h4>
 <p style="margin: 0 0 6px; font-size: 14px; color: #333;">De temperatuur bepaalt of de chemische samenstelling van het monster verandert.</p>
-<p style="margin: 0; font-size: 13px; color: #555;"><em>Voorbeeld:</em> bij emissiemeting van rookgassen kan condensatie optreden; SO<sub>x</sub> lost makkelijk op in water. Sample ruim boven het dauwpunt houden via een verwarmde leiding.</p>
+<p style="margin: 0; font-size: 13px; color: #555;"><em>Voorbeeld:</em> rookgassen bevatten veel water, waardoor er een grote kans is op condensatie. Sommige stoffen, zoals <a href="../afkortingen.html#abbr-SO-jump" style="text-decoration: none;"><abbr title="zwaveldioxide: Giftig en bijtend gas. Ontstaat bij verbranding van zwavelhoudende brandstof. Wordt door CEMS gemeten in rookgas." style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;">SO₂</abbr></a>, lossen makkelijk op in water. Houd het sample ruim boven het dauwpunt, bijvoorbeeld met een verwarmde sampleleiding. Daarna kan de waterdamp met een koeler worden verwijderd, zodat het droge gas zonder kans op condensatie wordt gemeten.</p>
 </div>
 <div style="flex: 1 1 220px; min-width: 240px; background: #fff; border-left: 4px solid #ff9800; padding: 16px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
 <h4 style="margin: 0 0 8px; color: #333;">3. Fysische eigenschappen op orde</h4>
@@ -207,58 +208,55 @@
 </div>
 <div style="flex: 1 1 220px; min-width: 240px; background: #fff; border-left: 4px solid #9c27b0; padding: 16px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
 <h4 style="margin: 0 0 8px; color: #333;">4. Levensduur van de analyzer</h4>
-<p style="margin: 0 0 6px; font-size: 14px; color: #333;">Een analyzer die te warm wordt is slijtage-gevoeliger, kan gaan afwijken en sneller defect raken.</p>
-<p style="margin: 0; font-size: 13px; color: #555;"><em>Voorbeeld:</em> pH-elektrodes hebben een maximale gebruikstemperatuur rond 80°C. Boven deze grens neemt de levensduur sterk af. Afkoelen tot onder de gebruikstemperatuur is de oplossing.</p>
+<p style="margin: 0 0 6px; font-size: 14px; color: #333;">Onderdelen in een analyzer kunnen bij een te hoge of te lage temperatuur sneller defect raken. Denk aan meetsensoren of koelers. Ook de elektronica kan door te hoge temperaturen sneller defect raken.</p>
+<p style="margin: 0; font-size: 13px; color: #555;"><em>Voorbeeld:</em> bij een meting van opgeloste zuurstof (<a href="../afkortingen.html#abbr-O-jump" style="text-decoration: none;"><abbr title="zuurstof: Onmisbaar voor verbranding en ademhaling. In lucht zit 21%. Te laag (&lt;19,5%) of te hoog (&gt;23,5%) is gevaarlijk." style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;">O₂</abbr></a>) in ketelwater ligt de maximale gebruikstemperatuur van de elektrode rond 50°C. Boven deze temperatuur raakt de sensor defect. Afkoelen tot onder de maximale gebruikstemperatuur is de oplossing.</p>
 </div>
 </div>
 <h4>Hoe regel je de temperatuur?</h4>
 <p>Twee hoofd-strategieën, afhankelijk van of je naar de analyzer-temperatuur toe moet werken (afkoelen of opwarmen) of die juist constant moet houden gedurende het transport.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; max-width: 780px;">
 <div style="flex: 1 1 320px; min-width: 280px; background: #fff; border-left: 4px solid #006445; padding: 16px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
-<h4 style="margin: 0 0 8px; color: #333;">🧊 Afkoelen of opwarmen — warmtewisselaar</h4>
-<p style="margin: 0 0 8px; font-size: 14px; color: #333;">Een warmtewisselaar draagt warmte over tussen twee media zonder dat ze in direct contact komen. Het procesmonster loopt door de wisselaar; aan de andere kant zit koelwater, lucht of een olie- of waterbad.</p>
-<p style="margin: 0; font-size: 13px; color: #c62828;"><strong>⚠️ Niet te snel afkoelen:</strong> dat geeft schokeffecten, stoffen kunnen plotseling neerslaan en het monster verliest representativiteit.</p>
+<h4 style="margin: 0 0 8px; color: #333;">🧊 Afkoelen of opwarmen: de warmtewisselaar</h4>
+<p style="margin: 0 0 8px; font-size: 14px; color: #333;">Een warmtewisselaar draagt warmte over van het ene medium naar het andere, zonder dat de twee media mengen. Je gebruikt hem om een monster af te koelen of op te warmen, zodat het geschikt wordt voor transport en analyse. Aan de andere kant stroomt een koelmedium (koelwater, lucht, een glycol-watermengsel of een koelmachine) of een verwarmingsmedium (elektrische verwarming, warm water, stoom of thermische olie).</p>
+<p style="margin: 0; font-size: 13px; color: #c62828;"><strong>⚠️ Let op:</strong> koel alleen als het nodig is, verwarm alleen als het nodig is, en voorkom altijd ongewenste faseveranderingen, neerslag en verlies van de stoffen die je wilt meten.</p>
 </div>
 <div style="flex: 1 1 320px; min-width: 280px; background: #fff; border-left: 4px solid #e65100; padding: 16px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
-<h4 style="margin: 0 0 8px; color: #333;">🔥 Op temperatuur houden — verwarmde leidingen</h4>
+<h4 style="margin: 0 0 8px; color: #333;">🔥 Op temperatuur houden: drie manieren</h4>
 <ul style="margin: 0; padding-left: 20px; font-size: 14px; color: #333;">
-<li>Elektrische heating-trace of stoom rondom de sample-leiding.</li>
-<li>Isolatie eromheen om warmte vast te houden.</li>
-<li>Temperatuursensor + regelaar voor constante temperatuur (kastverwarming).</li>
+<li><strong>Isolatie.</strong> Eenvoudig, goedkoop en weinig onderhoud, maar zonder eigen warmtebron en dus beperkt inzetbaar.</li>
+<li><strong>Elektrische tracing.</strong> Een verwarmingskabel langs de leiding, samen met isolatie. Goed te regelen en geschikt voor grotere afstanden. Er is wel voeding nodig en een verwarmingselement kan defect raken.</li>
+<li><strong>Stoomtracing.</strong> Een stoomleiding parallel aan de sampleleiding, samen geïsoleerd. Grote verwarmingscapaciteit en betrouwbaar, zonder elektrische apparatuur. Wel kans op oververhitting, er is een condensaatafvoer nodig en het vraagt meer onderhoud.</li>
 </ul>
 </div>
 </div>
 <div style="background: #f5f5f5; border: 2px dashed #bdbdbd; border-radius: 8px; padding: 20px; margin: 16px 0; max-width: 400px;">
 <p style="margin: 0; color: #757575;">📷 Foto volgt: verwarmde sampleleiding met elektrische tracing</p>
 </div>
+<p>Een warmtewisselaar doet zijn werk goed als de analyzer binnen zijn ontwerpspecificaties werkt, het monster representatief blijft, de responstijd acceptabel blijft en er geen condensatie, uitgassing of neerslag optreedt die de meetwaarde beïnvloedt. Complete verwarmde sampleleidingen, met tracing en isolatie al samengebouwd, zijn bij verschillende leveranciers te koop.</p>
 <div style="margin: 16px 0;">
-<p style="background: #e8f5e9; padding: 12px; border-left: 4px solid #4caf50; margin: 0;"><strong>📖 Praktijkvoorbeeld: vochtmeting in gas</strong></p>
+<p style="background: #e8f5e9; padding: 12px; border-left: 4px solid #4caf50; margin: 0;"><strong>📖 Praktijkvoorbeeld: vochtmeting in aardgas</strong></p>
 <div style="background: #f5f5f5; padding: 16px; border-left: 4px solid #bdbdbd;">
 <p style="margin: 0;"><strong>De situatie:</strong></p>
 <ul style="margin: 4px 0 8px 0; padding-left: 24px;">
 <li>Aardgas bij -20°C en 40 bar.</li>
-<li>Water kan kristallen vormen bij deze condities.</li>
-<li>De analyzer heeft gas nodig bij de juiste condities (zonder ijskristallen).</li>
+<li>Water kan als ijs of hydraat aanwezig zijn.</li>
 </ul>
 <p style="margin: 8px 0 0;"><strong>Wat moet je doen?</strong></p>
 <ul style="margin: 4px 0 8px 0; padding-left: 24px;">
-<li>Druk verlagen naar 2 bar.</li>
-<li>Gecontroleerd opwarmen naar +20°C.</li>
-<li>Het aanwezige water zal bij die condities in de gasfase zijn.</li>
-<li>Nu kan de analyzer het water meten.</li>
-<li>Het monster blijft representatief (dezelfde hoeveelheid water, alleen andere vorm).</li>
+<li>Bij vochtmetingen moet het water tijdens het transport naar de analyzer volledig in de gasfase blijven.</li>
+<li>Zodra water condenseert of bevriest, is het monster niet meer representatief en meet de analyzer te lage waarden.</li>
 </ul>
 </div>
 </div>
 <h4>Vochtmeting in gas: snelheid is alles</h4>
 <ol>
-<li><strong>Druk zo snel mogelijk verlagen:</strong> reduceer de druk verwarmd en zo dicht mogelijk bij het sample-punt. Hiermee voorkom je dat hoge druk door de hele installatie loopt en verminder je het risico op condensatie en ijsvorming (denk aan aardgas bij -20°C en 40 bar, waar ijskristallen snel kunnen ontstaan).</li>
-<li><strong>Altijd boven het dauwpunt blijven:</strong> gebruik verwarmde leidingen zodat het monster nergens in het sample-systeem onder het dauwpunt komt. Na de drukval warm je het gas op om fase-overgangen te voorkomen.</li>
-<li><strong>Volume van het sample-systeem minimaliseren:</strong> houd het totale volume zo klein mogelijk om een snelle responstijd te garanderen. Hoe compacter het systeem, hoe sneller veranderingen in het procesgas zichtbaar worden bij de analyzer.</li>
+<li><strong>Verlaag de druk zo vroeg mogelijk:</strong> breng de druk terug met een verwarmde drukregelaar, bij voorkeur zo dicht mogelijk bij het aftappunt. Zo voorkom je dat hoge druk door het hele samplesysteem loopt en wordt de kans op condensatie, hydraatvorming of ijsvorming een stuk kleiner.</li>
+<li><strong>Houd het monster boven het dauwpunt:</strong> zorg dat de temperatuur van het monster op geen enkel punt in het samplesysteem onder het dauwpunt komt. Gebruik waar nodig verwarmde leidingen, verwarmde drukregelaars en geïsoleerde componenten. Na de drukverlaging wordt het monster vaak extra verwarmd om faseovergangen te voorkomen.</li>
+<li><strong>Houd het systeemvolume klein:</strong> houd leidingen zo kort mogelijk en beperk het totale interne volume. Een klein volume verkort de transporttijd en verbetert de responstijd. Veranderingen in het proces zie je daardoor sneller bij de analyzer.</li>
 </ol>
 <div style="max-width: 780px; margin: 20px 0;">
 <div style="border: 2px solid #b0bd36; border-radius: 10px; padding: 12px; margin: 14px 0;">
-<p style="margin: 0 0 8px;"><strong>Bij meting van vocht in aardgas (-20°C, 40 bar) wordt de druk eerst verlaagd naar 2 bar. Wat is een typisch fysisch effect waar je rekening mee moet houden?</strong></p>
+<p style="margin: 0 0 8px;"><strong>Bij een vochtmeting in aardgas (-20°C, 40 bar) wordt de druk eerst verlaagd. Wat is een typisch fysisch effect waar je rekening mee moet houden?</strong></p>
 <details style="border: 1px solid #e6e6e6; border-radius: 8px; padding: 8px; margin: 8px 0;">
 <summary style="list-style: none; cursor: pointer; background: #006445; color: #fff; padding: 8px 10px; border-radius: 6px; display: block;">A) Het gas warmt op door de drukverlaging</summary>
 <div style="margin-top: 8px;">❌ Bij gasexpansie koelt het gas juist af (Joule-Thomson), niet andersom.</div>
@@ -279,8 +277,8 @@
 </div>
 <h3 style="margin-top: 30px;">3.6 Drukregeling: Constante druk = Betrouwbare meting</h3>
 <p>De onzichtbare kracht die alles bepaalt</p>
-<p>Druk is een van die dingen die je niet ziet, maar die enorm belangrijk zijn. Denk aan een fietsband: met te weinig druk fiets je zwaar en krijg je een lekke band, met te veel druk knalt hij uit elkaar. In de plant is het precies hetzelfde verhaal, maar dan met veel grotere gevolgen.</p>
-<p>In een typisch proces heb je vaak behoorlijk hoge drukken - denk aan 10, 20, soms wel 100 bar. Dat is 100 keer de luchtdruk die je normaal hebt! Maar je analyzer? Die kan daar meestal helemaal niet tegen. Die is ontworpen voor lage drukken, vaak maar 2 of 3 bar. Als je die hoge procesdruk rechtstreeks op je analyzer zet, dan knalt hij uit elkaar.</p>
+<p>Druk is een van die dingen die je niet ziet, maar die enorm belangrijk zijn. Denk aan een fietsband: met te weinig druk fietst hij zwaar en slijt hij sneller, met te veel druk kan de band beschadigen of zelfs klappen. In de plant is het precies hetzelfde verhaal, maar dan met veel grotere gevolgen.</p>
+<p>In een typisch proces heb je vaak behoorlijk hoge drukken - denk aan 10, 20, soms wel 100 bar. Dat is 100 keer de luchtdruk die je normaal hebt! Maar je analyzer? Die kan daar meestal helemaal niet tegen. Die is ontworpen voor lage drukken, vaak maar 2 of 3 bar. Een te hoge druk kan onderdelen van de analyzer beschadigen, lekkages veroorzaken of tot onveilige situaties leiden.</p>
 <p>Maar druk doet nog veel meer. Het bepaalt de veiligheid (te hoge druk is levensgevaarlijk), het bepaalt soms hoe goed je analyzer meet (wisselende druk = wisselende meetwaarden), en het bepaalt zelfs of iets gas blijft of juist vloeistof wordt. Hoge druk kan een gas laten condenseren tot vloeistof, lage druk kan lichte delen van een vloeistof laten te verdampen.</p>
 <p>Laten we kijken waarom drukregeling zo cruciaal is en hoe je het goed doet.</p>
 <div style="text-align: left; margin: 20px 0;">
@@ -289,7 +287,7 @@
 </div>
 <div style="width: 100%; max-width: 640px; margin: 16px 0;">
 <img alt="Reduceerventielen PR-01 en PR-02 naast elkaar op de instrumentluchtleiding" loading="lazy" src="media/ana-m3-h3-foto11-reduceerventielen-pr01-pr02.jpg" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #e8e8e8;"/>
-<p style="margin: 8px 0 18px; text-align: center; color: #555; font-size: .9rem;"><em>Twee reduceerventielen in het analysehuis: PR-01 ingesteld op 0,5 BarG en PR-02 op 0,34 BarG. Ze staan <strong>naast elkaar</strong>, elk met een eigen aftakking van dezelfde leiding en elk voor een eigen stroom. Twee regelaars achter elkaar zet je neer als de procesdruk hoog is en je de drukval wilt spreiden; hier komt de druk al laag binnen, dus is &eacute;&eacute;n reduceer per stroom genoeg.</em></p>
+<p style="margin: 8px 0 18px; text-align: center; color: #555; font-size: .9rem;"><em>Twee reduceerventielen in het analysehuis: PR-01 ingesteld op 0,5 BarG en PR-02 op 0,34 BarG. Ze staan <strong>naast elkaar</strong>, elk met een eigen aftakking van dezelfde leiding en elk voor een eigen stroom. Twee regelaars achter elkaar zet je neer als de procesdruk hoog is en je de drukval wilt spreiden; hier komt de druk al laag binnen, dus is één reduceer per stroom genoeg.</em></p>
 </div>
 <h4>Drie redenen voor drukregeling</h4>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin: 20px 0; max-width: 780px;">
@@ -312,7 +310,7 @@
 <div style="flex: 1 1 220px; max-width: 260px; border: 1px solid #ccc; border-radius: 10px; padding: 15px; background: #fff;">
 <div style="display: flex; align-items: center; margin-bottom: 10px;">
 <div style="width: 32px; height: 32px; border-radius: 50%; background: #f39c12; color: white; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: bold;">3</div>
-<h4 style="margin: 0 0 0 10px; font-size: 16px; color: #333;">Fase-gedrag beïnvloeden</h4>
+<h4 style="margin: 0 0 0 10px; font-size: 16px; color: #333;">Fasegedrag beïnvloeden</h4>
 </div>
 <p style="font-size: 14px; color: #333; margin: 0 0 6px;">Druk bepaalt of iets in de gas- of vloeistoffase is — net als temperatuur:</p>
 <ul style="margin: 0; padding-left: 18px; font-size: 13px; color: #333;">
@@ -411,7 +409,7 @@
 <ul style="margin: 4px 0 0 0;padding-left: 24px;">
 <li>De analyzer krijgt constante druk, dus een nauwkeurigere meting.</li>
 <li>Bij drukschommelingen in het proces blijft de meting stabiel.</li>
-<li>Veilig: als de eerste regelaar faalt, vangt de tweede het op.</li>
+<li>Veilig: de tweede regelaar zorgt voor een stabielere drukregeling. Afhankelijk van de maximale procesdruk kan een extra overdrukbeveiliging nodig zijn.</li>
 </ul>
 </div>
 </div>
@@ -426,43 +424,45 @@
 <h4>Belangrijk bij drukregeling: flow</h4>
 <p>Een drukregelaar werkt alleen goed als er voldoende doorstroming is:</p>
 <ul>
-<li><strong>Te weinig flow:</strong> druk kan niet stabiel gehouden worden.</li>
+<li><strong>Zeer lage of sterk wisselende flow:</strong> de drukregeling kan minder stabiel of minder nauwkeurig worden.</li>
 <li><strong>Te veel flow:</strong> drukregelaar kan niet meer regelen.</li>
 <li><strong>Juiste flow:</strong> stabiele druk en <a href="../afkortingen.html#abbr-representatief-monster-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="Een monster dat dezelfde samenstelling heeft als het materiaal in de hoofdleiding, op het moment van bemonsteren.">representatief monster</abbr></a>.</li>
 </ul>
 <h4>Praktische tips voor drukregeling</h4>
 <ul>
-<li>Altijd multi-stage gebruiken bij grote drukverschillen (&gt;10 bar verschil).</li>
+<li>Overweeg een tweetrapsregeling bij grote drukverschillen, temperatuurgevoelige toepassingen, kans op condensatie of als een zeer stabiele uitgangsdruk nodig is.</li>
 <li>Controleer regelmatig de ingestelde druk.</li>
 <li>Installeer manometers voor en na de regelaar.</li>
 </ul>
 <p><strong>Let op tekenen van problemen:</strong></p>
 <ul>
 <li>Condensaat na de regelaar (te veel afkoeling).</li>
-<li>Zwevende druk (regelaar werkt niet goed).</li>
+<li>Drukkruip of schommelende druk (regelaar werkt niet goed).</li>
 <li>IJsvorming (te koud).</li>
 </ul>
+<h4 style="margin-top: 22px;">Overdrukbeveiliging</h4><div style="background: #fff3cd; padding: 12px; border-left: 4px solid #ffc107; margin: 12px 0; max-width: 780px;"><p style="margin: 0;"><strong>Belangrijke veiligheidsregel:</strong> achter een drukregelaar moet altijd worden beoordeeld of een overdrukbeveiliging nodig is.</p></div><p>Deze overdrukbeveiligingen kom je tegen:</p><ul><li><strong>Relief valve (overdrukventiel).</strong> Opent geleidelijk als de druk boven een ingestelde waarde komt en laat een beperkte hoeveelheid medium ontsnappen, totdat de druk weer binnen veilige grenzen ligt. Beschermt vaak filters, flowmeters, samplekoelers, analyzerpanelen en drukregelaars.</li><li><strong>PSV (Pressure Safety Valve).</strong> Beschermt installaties en drukapparatuur tegen gevaarlijke overdruk. Anders dan een relief valve opent een PSV vrijwel volledig zodra de ingestelde druk is bereikt, zodat in korte tijd veel medium wordt afgevoerd. Zit vooral op drukvaten, separators, sample receivers en apparatuur die onder de wetgeving voor drukapparatuur valt.</li><li><strong>Rupture disc (breekplaat).</strong> Een dun metalen membraan dat scheurt als een vooraf bepaalde druk wordt overschreden. Reageert zeer snel, heeft geen bewegende delen en is geschikt voor corrosieve media. Na het aanspreken moet de breekplaat worden vervangen.</li></ul>
 <h3 style="margin-top: 30px;">3.7 Alles bij elkaar: Een compleet systeem</h3>
 <p>Van losse onderdelen naar een werkend geheel</p>
 <div style="width: 100%; max-width: 720px; margin: 16px 0;">
 <img alt="Het complete sample-conditioning-paneel van de biodieselinstallatie" loading="lazy" src="media/ana-m3-h3-foto12-sampleconditioning-paneel.jpg" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #e8e8e8;"/>
-<p style="margin: 8px 0 18px; text-align: center; color: #555; font-size: .9rem;"><em>Het complete sample-conditioning-paneel van deze installatie, opgebouwd op een RVS-plaat: coalescers, rotameters, drukregelaars, naaldventielen en afsluiters, allemaal met een tagplaatje erbij. Let op het verschil met het rookgasvoorbeeld hierboven: dit is een <strong>vloeistofsysteem</strong> voor biodiesel. Dezelfde bouwstenen, maar zonder verwarmde leiding en koeler.</em></p>
+<p style="margin: 8px 0 18px; text-align: center; color: #555; font-size: .9rem;"><em>Het complete sample-conditioning-paneel van deze installatie, opgebouwd op een <a href="../afkortingen.html#abbr-RVS-jump" style="text-decoration: none;"><abbr title="Roestvast staal: Staal met chroom erin, waardoor het niet roest. In analyzersystemen het standaardmateriaal voor leidingen en fittingen." style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;">RVS</abbr></a>-plaat: coalescers, rotameters, drukregelaars, naaldventielen en afsluiters, allemaal met een tagplaatje erbij. Let op het verschil met het rookgasvoorbeeld hierboven: dit is een <strong>vloeistofsysteem</strong> voor biodiesel. Dezelfde bouwstenen, maar zonder verwarmde leiding en koeler.</em></p>
 </div>
 <div style="background: #f5f5f5; border: 2px dashed #bdbdbd; border-radius: 8px; padding: 20px; margin: 16px 0; max-width: 500px;">
 <p style="margin: 0; color: #757575;">📊 Tekening volgt: het sample-systeem van een rookgas-O₂-meting in zeven stappen</p>
 </div>
 <p>Tot nu toe hebben we filtratie, temperatuur en druk apart bekeken. Maar in de praktijk werk je nooit met maar één techniek tegelijk. Je hebt ze alle drie nodig, en ze moeten perfect op elkaar afgestemd zijn. Het is een beetje zoals koken: je hebt ingrediënten (filtering), je moet ze op de juiste temperatuur brengen (temperatuurregeling), en je moet de juiste druk gebruiken (denk aan een snelkookpan). Als je één stap verkeerd doet of in de verkeerde volgorde, mislukt je gerecht.</p>
 <p>De vraag is dus: in welke volgorde doe je wat? En waarom is die volgorde belangrijk?</p>
-<p>Laten we kijken naar een typische opbouw van een compleet monstervoorbereidingssysteem. Dit is geen wet van Meden en Perzen, maar het is wel een logische manier die in de praktijk vaak wordt gebruikt.</p>
-<p>Typische opbouw van een monstervoorbereidingssysteem (afhankelijk van wat je meet):</p>
+<p>Laten we kijken naar een typische opbouw van een compleet monstervoorbereidingssysteem. Er bestaat geen standaardvolgorde die voor alle toepassingen geschikt is. Een monstervoorbereidingssysteem wordt ontworpen op basis van het proces, het fasegedrag van het monster, de analysetechniek en de gewenste representativiteit. De opbouw hieronder is een veelvoorkomend voorbeeld.</p>
+<p>De precieze volgorde hangt af van het monster en van wat je meet:</p>
 <ol>
-<li><strong>Grove filtering:</strong> direct na het aftappunt. Haalt grote deeltjes (&gt;100 μm) weg en beschermt de rest van het systeem tegen grove vervuiling.</li>
+<li><strong>Grove filtering:</strong> direct na het aftappunt. Verwijdert de grootste deeltjes en beschermt leidingen, ventielen, regelaars en analyzers tegen vervuiling.</li>
 <li><strong>Temperatuurregeling:</strong> afkoelen of opwarmen via warmtewisselaar of verwarmde leiding (bijv. van 300°C naar 45°C).</li>
-<li><strong>Fijne filtering:</strong> net voor de drukverlaging. Bescherming tegen fijne deeltjes (&lt;10 μm).</li>
+<li><strong>Tussenfiltering:</strong> net voor de drukverlaging. Bescherming tegen fijne deeltjes (&lt;10 μm).</li>
 <li><strong>Eerste drukverlaging:</strong> van procesdruk naar een tussendruk (bijv. 40 → 10 bar). Multi-stage bij grote drukverschillen.</li>
 <li><strong>Tweede drukverlaging:</strong> naar de uiteindelijke analyzerdruk (bijv. 10 → 2 bar). Fijnregeling voor stabiele meetomstandigheden.</li>
 <li><strong>Fijne filtering:</strong> net voor de analyzer (laatste beschermingslaag). Bescherming tegen fijne deeltjes (&lt;1 μm).</li>
 </ol>
+<p><strong>Let op:</strong> bij elke drukverlaging moet worden beoordeeld of een extra overdrukbeveiliging nodig is. Bij gas onder hoge druk verlaag je vaak eerst de druk, met een verwarmde regelaar dicht bij het aftappunt (zie de vochtmeting in 3.5). Is het monster te heet voor een gewone drukregelaar of kan een vloeistof gaan koken? Dan koel je eerst, zoals in deze opbouw.</p>
 <div style="margin: 16px 0;">
 <p style="background: #e8f5e9; padding: 12px; border-left: 4px solid #4caf50; margin: 0;"><strong>📖 Praktijkvoorbeeld: complete setup voor emissiemeting in rookgas</strong></p>
 <div style="background: #f5f5f5; padding: 16px; border-left: 4px solid #bdbdbd;">
@@ -472,24 +472,24 @@
 <li>Temperatuur: 400°C.</li>
 <li>Druk: 1,2 bara (lichte overdruk).</li>
 <li>Bevat stof, roet en waterdamp.</li>
-<li>Zuurstof, <a href="../afkortingen.html#abbr-CO-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="koolmonoxide: Reukloos en zeer giftig gas dat ontstaat bij onvolledige verbranding. Grenswaarde meestal 25 ppm.">CO</abbr></a>, <a href="../afkortingen.html#abbr-SO-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="zwaveldioxide: Giftig en bijtend gas. Ontstaat bij verbranding van zwavelhoudende brandstof. Wordt door CEMS gemeten in rookgas.">SO₂</abbr></a> en <a href="../afkortingen.html#abbr-NOx-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="stikstofoxiden: Verzamelnaam voor NO en NO₂. Ontstaan bij hoge verbrandingstemperaturen. Wettelijke uitstootgrenzen via CEMS bewaakt. Schrijfwijze zonder subscript van NOₓ.">NOx</abbr></a> moeten gemeten worden.</li>
+<li>Zuurstof, <a href="../afkortingen.html#abbr-CO-jump" style="text-decoration: none;"><abbr title="koolmonoxide: Reukloos en zeer giftig gas dat ontstaat bij onvolledige verbranding. Grenswaarde meestal 25 ppm." style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;">CO</abbr></a> en <a href="../afkortingen.html#abbr-NOx-jump" style="text-decoration: none;"><abbr title="stikstofoxiden: Verzamelnaam voor NO en NO₂. Ontstaan bij hoge verbrandingstemperaturen. Wettelijke uitstootgrenzen via CEMS bewaakt. Schrijfwijze zonder subscript van NOₓ." style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;">NOx</abbr></a> moeten gemeten worden (SO₂ lost op in het condensaat; voor SO₂ kies je een warme, natte meting, zie 3.5).</li>
 </ul>
 <p style="margin: 8px 0 0;"><strong>De analyzer:</strong></p>
 <ul style="margin: 4px 0 8px 0; padding-left: 24px;">
 <li>Heeft schoon, droog gas nodig.</li>
-<li>Temperatuur: 60°C.</li>
+<li>Temperatuur: tussen 5 en 40°C, dauwpunt rond 4°C.</li>
 <li>Druk: 1,05 bara.</li>
 </ul>
 <details style="border: 1px solid #b0bd36; border-radius: 8px; padding: 8px 12px; margin: 12px 0 8px 0; background: #fff;">
 <summary style="cursor: pointer; color: #006445; padding: 4px 0;"><strong>⚙️ Bekijk de complete oplossing in 7 stappen</strong></summary>
 <ol style="margin: 8px 0 8px 0; padding-left: 24px;">
-<li><strong>Aftappunt met grove filter:</strong> sintered metal filter (poreus metaal met microscopisch kleine gaatjes; werkt als zeer fijne zeef die ook bij hoge temperaturen stabiel blijft). Haalt roet en grote deeltjes weg, blijft heet door de hoge gastemperatuur (180°C+) waardoor water niet kan condenseren.</li>
+<li><strong>Aftappunt met grove filter:</strong> gesinterd metaalfilter (poreus metaal met microscopisch kleine gaatjes; werkt als een zeer fijne zeef die ook bij hoge temperaturen stabiel blijft). Haalt roet en grote deeltjes weg. Het filter blijft boven het waterdauwpunt van het rookgas, zodat er geen condensatie optreedt.</li>
 <li><strong>Verwarmde leiding:</strong> sample-leiding verwarmen op 180°C (meestal met elektrische heating trace, verwarmingskabels langs de leiding). Voorkomt condensatie van water (water blijft gas).</li>
-<li><strong>Verwarmde pomp:</strong> een membraampomp creëert een kleine overdruk.</li>
-<li><strong>Koeler:</strong> gecontroleerd afkoelen van 180°C naar 4°C. Langzaam genoeg (eventueel 2-traps) om evenwicht te behouden, snel genoeg om chemische reacties te stoppen (in dit geval wil je <a href="../afkortingen.html#abbr-SO-jump" style="text-decoration: none;"><abbr style="color: #006445; font-weight: 600; text-decoration: underline dotted #006445; text-underline-offset: 3px; cursor: help;" title="zwaveldioxide: Giftig en bijtend gas. Ontstaat bij verbranding van zwavelhoudende brandstof. Wordt door CEMS gemeten in rookgas.">SO₂</abbr></a> behouden).</li>
+<li><strong>Verwarmde pomp:</strong> een verwarmde membraampomp zuigt het rookgas aan en voert het onder lichte overdruk naar de analyzer. Het gas is hier nog heet, zodat er in de pomp geen water condenseert. Er bestaan ook systemen met de pomp ná de koeler (zoals bij het fornuis in hoofdstuk 3.4).</li>
+<li><strong>Koeler:</strong> koel het gas snel af van 180°C naar ongeveer 4°C, eventueel in twee trappen. Hoe korter het gas in contact is met het condensaat, hoe minder er van de te meten stoffen in het water oplost. Let op: dit geldt voor droge extractieve metingen. Voor sommige componenten, zoals NH₃, HCl, HF of bepaalde SO₂-metingen, wordt het monster juist verwarmd gehouden en niet gekoeld.</li>
 <li><strong>Waterafscheider:</strong> klein vat waar het gas doorheen stroomt; waterdruppels zakken naar beneden (condensaat) en worden automatisch afgevoerd. Alleen droog gas gaat door naar de analyzer.</li>
-<li><strong>Fijn filter:</strong> 5 μm filter (ongeveer 10x kleiner dan een haar). Laatste bescherming voor de gevoelige analyzer-sensor.</li>
-<li><strong>Flowmeter:</strong> controleert of de flow constant is en geeft alarm bij te weinig of te veel flow.</li>
+<li><strong>Eindfilter:</strong> filter van 5 μm (ongeveer een tiende van de dikte van een haar). Laatste bescherming voor de gevoelige analyzer-sensor.</li>
+<li><strong>Flowbewaking:</strong> de monsterflow moet binnen de ontwerpgrenzen blijven. Dat controleer je met een flowmeter, een flowschakelaar (flowswitch) of een flowtransmitter. Bij een afwijking komt er een alarm, zodat verstoppingen, lekkages of pompstoringen op tijd worden opgemerkt.</li>
 </ol>
 </details>
 <p style="margin: 8px 0 0;"><strong>Het resultaat:</strong></p>
@@ -501,9 +501,9 @@
 </ul>
 </div>
 </div>
+<h4 style="margin-top: 22px;">Aanvullende techniek: fast-loop systemen</h4><p>Bij lange afstanden tussen proces en analyzer wordt vaak een fast loop toegepast. Een relatief grote sampleflow brengt het monster snel naar de analyzer. Alleen een klein deel van die flow wordt echt geanalyseerd.</p><p><strong>Voordelen:</strong></p><ul><li>Kortere responstijd.</li><li>Een representatiever monster.</li><li>Minder stilstaand product.</li></ul>
 </section>
 <section class="item3" style="margin-top: 50px;">
-
 <div class="zadkine-navigation-button grow"><a href="ana-m3-h3-samenvatting.html" style="display: block; white-space: normal; padding-right: 48px;"> 📝 Samenvatting &amp; Reflectie 3.3 </a></div>
 <div class="zadkine-navigation-button grow"><a href="ana-m3-overzicht.html" style="display: block; white-space: normal; padding-right: 48px;"> 📂 Module-overzicht</a></div>
 <div class="zadkine-navigation-button grow"><a href="../ana-m4/ana-m4-overzicht.html" style="display: block; white-space: normal; padding-right: 48px;"> 👉 Module 4 </a></div>
@@ -514,7 +514,7 @@
         <div class="feedback-bar">
             <p>Heb je feedback op deze pagina? Laat het weten via GitHub.</p>
             <div class="feedback-buttons">
-                <a href="https://github.com/Teacher4AI/tcr-feedback/issues/new?title=Feedback%3A%203.3%20Sample%20conditioning&body=**Pagina%3A**%203.3%20Sample%20conditioning%0A**Bestand%3A**%20ana-m3-h3-sample-conditioning.html%0A%0A---%0A%0A**Mijn%20feedback%3A**%0A%0A_Beschrijf%20hier%20je%20feedback._%0A&labels=feedback" target="_blank" class="btn-feedback">Geef feedback</a>
+                <a href="https://github.com/Teacher4AI/tcr-feedback/issues/new?title=Feedback%3A%203.3%20Sample%20conditioning&body=%2A%2APagina%3A%2A%2A%203.3%20Sample%20conditioning%0A%2A%2ABestand%3A%2A%2A%20ana-m3-h3-sample-conditioning.html%0A%0A---%0A%0A%2A%2AMijn%20feedback%3A%2A%2A%0A%0A_Beschrijf%20hier%20je%20feedback._%0A&labels=feedback" target="_blank" class="btn-feedback">Geef feedback</a>
                 <a href="https://github.com/Teacher4AI/tcr-feedback/issues?q=is%3Aissue+label%3Afeedback+%223.3%20Sample%20conditioning%22+in%3Atitle" target="_blank" class="btn-view-feedback">Bekijk alle feedback</a>
             </div>
         </div>
